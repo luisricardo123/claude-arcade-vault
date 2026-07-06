@@ -29,6 +29,9 @@ pnpm lint     # ESLint (flat config, eslint.config.mjs)
 
 There is no test runner configured yet.
 
+## Skills
+Usa siempre /frontend-design para diseniar la interfaz de usuario.
+
 ## Architecture
 
 - **Next.js 16** (App Router) with **React 19** and **TypeScript** in strict mode.
